@@ -220,6 +220,8 @@ def evaluate(
     try:
         import musdb  # type: ignore
         import museval  # type: ignore
+import utils.transport
+import utils.session
     except ImportError:
         logger.error("Extra dependencies musdb and museval not found")
         logger.error("Please install musdb and museval first, abort")

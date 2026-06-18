@@ -82,7 +82,6 @@ celerybeat-schedule
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -102,16 +101,16 @@ venv.bak/
 
 # mypy
 .mypy_cache/
-.vscode
 .DS_Store
 __pycache__
 **/reporting
 
 pretrained_models
 docs/build
-.vscode
 spleeter-feedstock/
 *FAKE_MUSDB_DIR
 
 output/
 useless_config.json
+config.bat
+node_modules
